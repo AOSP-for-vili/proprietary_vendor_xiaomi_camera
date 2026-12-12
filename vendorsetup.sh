@@ -41,3 +41,4 @@ apply_patch "frameworks/base" "memecam/0002-core-camera2-StreamConfigurationMap-
 echo 'Applying DeviceWebcamService patches'
 apply_patch "packages/services/DeviceAsWebcam" "DeviceAsWebcam/0001-yuv-reswizzling.patch"
 apply_patch "vendor/qcom/opensource/usb" "DeviceAsWebcam/0002-disable-1080p-advertising.patch"
+apply_patch "packages/services/DeviceAsWebcam" "DeviceAsWebcam/0003-reduce-stream-noise.patch"
